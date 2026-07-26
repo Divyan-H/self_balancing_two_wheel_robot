@@ -1,0 +1,14 @@
+# ==========================================================
+# requirements.txt
+# ----------------------------------------------------------
+# Python dependencies for the RL side of this project.
+# ROS2 Humble is installed separately at the OS level (apt),
+# NOT through pip, so it is not listed here.
+# ==========================================================
+
+mujoco==3.1.6          # Physics simulator (runs the MJCF robot model)
+gymnasium==0.29.1       # Standard RL environment API (reset/step/spaces)
+stable-baselines3==2.3.2  # PPO algorithm implementation
+torch==2.3.1            # Neural network backend used by Stable-Baselines3
+tensorboard==2.16.2      # Training curve visualization
+numpy==1.26.4            # Array/math operations used in env.py

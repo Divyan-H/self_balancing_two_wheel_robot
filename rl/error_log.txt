@@ -1,0 +1,2657 @@
+2026-07-26 00:32:59.848394: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Traceback (most recent call last):
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorboard\compat\__init__.py", line 42, in tf
+    from tensorboard.compat import notf  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: cannot import name 'notf' from 'tensorboard.compat' (C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorboard\compat\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\self-balancing-robot\self-balancing-robot\rl\train.py", line 18, in <module>
+    from stable_baselines3 import PPO
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\stable_baselines3\__init__.py", line 3, in <module>
+    from stable_baselines3.a2c import A2C
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\stable_baselines3\a2c\__init__.py", line 1, in <module>
+    from stable_baselines3.a2c.a2c import A2C
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\stable_baselines3\a2c\a2c.py", line 7, in <module>
+    from stable_baselines3.common.buffers import RolloutBuffer
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\stable_baselines3\common\buffers.py", line 16, in <module>
+    from stable_baselines3.common.utils import get_device
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\stable_baselines3\common\utils.py", line 20, in <module>
+    from torch.utils.tensorboard import SummaryWriter
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\tensorboard\__init__.py", line 12, in <module>
+    from .writer import FileWriter, SummaryWriter  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\tensorboard\writer.py", line 18, in <module>
+    from ._embedding import get_embedding_info, make_mat, make_sprite, make_tsv, write_pbtxt
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\tensorboard\_embedding.py", line 9, in <module>
+    _HAS_GFILE_JOIN = hasattr(tf.io.gfile, "join")
+                              ^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorboard\lazy.py", line 65, in __getattr__
+    return getattr(load_once(self), attr_name)
+                   ^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorboard\lazy.py", line 97, in wrapper
+    cache[arg] = f(arg)
+                 ^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorboard\lazy.py", line 50, in load_once
+    module = load_fn()
+             ^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorboard\compat\__init__.py", line 45, in tf
+    import tensorflow
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\__init__.py", line 49, in <module>
+    from tensorflow._api.v2 import __internal__
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\_api\v2\__internal__\__init__.py", line 8, in <module>
+    from tensorflow._api.v2.__internal__ import autograph
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\_api\v2\__internal__\autograph\__init__.py", line 8, in <module>
+    from tensorflow.python.autograph.core.ag_ctx import control_status_ctx # line: 34
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\python\autograph\core\ag_ctx.py", line 21, in <module>
+    from tensorflow.python.autograph.utils import ag_logging
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\python\autograph\utils\__init__.py", line 17, in <module>
+    from tensorflow.python.autograph.utils.context_managers import control_dependency_on_returns
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\python\autograph\utils\context_managers.py", line 19, in <module>
+    from tensorflow.python.framework import ops
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\python\framework\ops.py", line 50, in <module>
+    from tensorflow.python.eager import context
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\python\eager\context.py", line 38, in <module>
+    from tensorflow.python.eager import execute
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\python\eager\execute.py", line 21, in <module>
+    from tensorflow.python.framework import dtypes
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\tensorflow\python\framework\dtypes.py", line 21, in <module>
+    import ml_dtypes
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\ml_dtypes\__init__.py", line 40, in <module>
+    from ml_dtypes._finfo import finfo
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\ml_dtypes\_finfo.py", line 31, in <module>
+    _bfloat16_dtype = np.dtype(bfloat16)
+                      ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 143, in _scalar_str
+    elif np.issubdtype(dtype, np.number):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\numerictypes.py", line 417, in issubdtype
+    arg1 = dtype(arg1).type
+           ^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 46, in __repr__
+    arg_str = _construction_repr(dtype, include_align=False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 100, in _construction_repr
+    return _scalar_str(dtype, short=short)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\divya\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\core\_dtype.py", line 104, in _scalar_str
+    byteorder = _byte_order_str(dtype)
+                ^^^^^^^^^^^^^^^^^^^^^^
+RecursionError: maximum recursion depth exceeded
